@@ -1,0 +1,9 @@
+asset_id,asset_name,asset_type,version,purpose,status,criticality
+AST-001,Ubuntu WSL2,Operating System,24.04.5 LTS,Linux lab environment,Active,High
+AST-002,Docker Desktop,Container Platform,Engine 29.10.1,Container management,Active,High
+AST-003,OWASP Juice Shop,Web Application,latest,Web security training,Stopped,Medium
+AST-004,Wazuh Manager,Security Service,4.12.0,Security event analysis,Stopped,High
+AST-005,Wazuh Indexer,Data Storage,4.12.0,Security event storage,Stopped,High
+AST-006,Wazuh Dashboard,Web Interface,4.12.0,Security visualization,Stopped,Medium
+AST-007,Wazuh Agent,Endpoint Agent,4.12.0,Endpoint monitoring,Inactive,High
+AST-008,Wireshark,Network Analysis Tool,5.0.0,Network traffic analysis,Available,Medium

@@ -1,0 +1,3 @@
+rule_id,severity,type,ip,failed_attempts
+RULE-001,HIGH,Possible Brute Force,192.0.2.50,8
+RULE-002,MEDIUM,Multiple Failed Logins,198.51.100.25,3

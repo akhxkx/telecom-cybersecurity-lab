@@ -1,0 +1,30 @@
+{
+    "summary": {
+        "total_events": 18,
+        "successful_logins": 5,
+        "failed_logins": 13,
+        "unique_ips": 5,
+        "failed_by_ip": {
+            "192.0.2.50": 8,
+            "198.51.100.25": 3,
+            "192.0.2.10": 1,
+            "203.0.113.15": 1
+        }
+    },
+    "alerts": [
+        {
+            "rule_id": "RULE-001",
+            "severity": "HIGH",
+            "type": "Possible Brute Force",
+            "ip": "192.0.2.50",
+            "failed_attempts": 8
+        },
+        {
+            "rule_id": "RULE-002",
+            "severity": "MEDIUM",
+            "type": "Multiple Failed Logins",
+            "ip": "198.51.100.25",
+            "failed_attempts": 3
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+Dec 11 09:00:01 novatel-srv01 sshd[1001]: Accepted password for analyst from 192.0.2.10 port 50101 ssh2
+Dec 11 09:02:15 novatel-srv01 sshd[1002]: Accepted publickey for sysadmin from 192.0.2.20 port 50102 ssh2
+Dec 11 09:05:10 novatel-srv01 sshd[1003]: Failed password for analyst from 192.0.2.10 port 50103 ssh2
+Dec 11 09:05:25 novatel-srv01 sshd[1004]: Accepted password for analyst from 192.0.2.10 port 50104 ssh2
+Dec 11 09:15:01 novatel-srv01 sshd[1201]: Failed password for admin from 192.0.2.50 port 51231 ssh2
+Dec 11 09:15:05 novatel-srv01 sshd[1202]: Failed password for admin from 192.0.2.50 port 51232 ssh2
+Dec 11 09:15:09 novatel-srv01 sshd[1203]: Failed password for admin from 192.0.2.50 port 51233 ssh2
+Dec 11 09:15:22 novatel-srv01 sshd[1204]: Failed password for admin from 192.0.2.50 port 51234 ssh2
+Dec 11 09:15:28 novatel-srv01 sshd[1205]: Failed password for admin from 192.0.2.50 port 51235 ssh2
+Dec 11 09:15:35 novatel-srv01 sshd[1206]: Failed password for admin from 192.0.2.50 port 51236 ssh2
+Dec 11 09:15:42 novatel-srv01 sshd[1207]: Failed password for admin from 192.0.2.50 port 51237 ssh2
+Dec 11 09:15:49 novatel-srv01 sshd[1208]: Failed password for admin from 192.0.2.50 port 51238 ssh2
+Dec 11 09:20:01 novatel-srv01 sshd[1301]: Failed password for invalid user test from 198.51.100.25 port 52001 ssh2
+Dec 11 09:20:08 novatel-srv01 sshd[1302]: Failed password for invalid user guest from 198.51.100.25 port 52002 ssh2
+Dec 11 09:20:15 novatel-srv01 sshd[1303]: Failed password for invalid user backup from 198.51.100.25 port 52003 ssh2
+Dec 11 09:25:01 novatel-srv01 sshd[1401]: Accepted publickey for sysadmin from 192.0.2.20 port 53001 ssh2
+Dec 11 09:30:05 novatel-srv01 sshd[1501]: Failed password for operator from 203.0.113.15 port 54001 ssh2
+Dec 11 09:30:12 novatel-srv01 sshd[1502]: Accepted password for operator from 203.0.113.15 port 54002 ssh2
+Dec 11 09:35:00 novatel-srv01 sshd[1601]: pam_unix(sshd:session): session closed for user analyst
+Dec 11 09:40:00 novatel-srv01 sudo[1701]: sysadmin : TTY=pts/0 ; PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/systemctl status ssh
